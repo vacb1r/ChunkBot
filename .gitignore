@@ -1,0 +1,8 @@
+.gradle/
+build/
+.idea/
+*.iml
+*.log
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+bots.yml

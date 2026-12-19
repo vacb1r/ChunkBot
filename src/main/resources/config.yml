@@ -1,0 +1,49 @@
+# ChunkBot • Paper 26.2
+# Menus follow each player's Minecraft language. / Menüler oyuncunun oyun diline uyar.
+config-version: 2
+
+permissions:
+  # Restrict commands to OPs and admins. / Komutları OP ve yöneticilerle sınırla.
+  op-only: false
+
+  # Allow players to edit each other's bots, including equipment and deletion.
+  # Oyuncular birbirlerinin botlarını düzenleyebilir, eşyalarını alabilir ve botları silebilir.
+  shared-control: true
+
+  # Let non-admins teleport to bots. / Tüm oyuncular botlara ışınlanabilsin.
+  allow-teleport-for-all: false
+
+limits:
+  # -1 means unlimited. Admins bypass these limits.
+  # -1 sınırsız anlamına gelir. Yöneticiler bu sınırların dışındadır.
+  max-active-total: -1
+  max-saved-per-player: -1
+
+naming:
+  # Automatic name prefix / Otomatik ad ön eki
+  auto-prefix: "Bot_"
+  # Player list label / Oyuncu listesi etiketi (MiniMessage)
+  tab-prefix: "<dark_gray>[<aqua>BOT<dark_gray>] <white>"
+
+# Defaults for new bots / Yeni botların varsayılan ayarları
+defaults:
+  mob-targetable: true
+  invulnerable: true
+  unpushable: true
+  pickup-items: false
+  ignore-sleep: true
+  sneaking: false
+  invisible: false
+  auto-attack: false
+  attack-interval-ticks: 24
+  auto-use: false
+  use-interval-ticks: 10
+  look-at-players: false
+
+protection:
+  # Prevent phantoms near bots. / Botların yakınında hayalet doğmasını önle.
+  prevent-phantoms: true
+
+lifecycle:
+  # Restart previously active bots. / Kapanışta aktif olan botları yeniden başlat.
+  restore-active-on-startup: true

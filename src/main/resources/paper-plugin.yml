@@ -1,0 +1,14 @@
+name: ChunkBot
+version: "1.4.0"
+main: dev.chunkbot.ChunkBotPlugin
+description: AFK bots and chunk loading with Turkish and English menus
+api-version: "26.2"
+authors:
+  - ChunkBot
+permissions:
+  chunkbot.use:
+    description: Create and manage bots
+    default: true
+  chunkbot.admin:
+    description: Manage all bots, teleport and bypass limits
+    default: op
